@@ -1,0 +1,135 @@
+{
+  "updated_at": "2026-12-27T18:19:52.606Z",
+  "total": 6,
+  "items": [
+    {
+      "id": "arxiv-2612.41446",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.24",
+      "published_at": "2026-12-24T18:59:11Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "Calabi's Conjectures for Hypersurfaces",
+      "desc": "In 1965, Calabi conjectured that all complete smooth minimal hypersurfaces $Σ^n$ in $\\mathbb{R}^{n+1}$ are unbounded, and if nonflat have unbounded projections on every $(n-1)$-dimensional subspace of $\\mathbb{R}^{n+1}$, later known as the Calabi-Yau problem …",
+      "links": [
+        {
+          "label": "arXiv:2612.41446",
+          "url": "https://arxiv.org/abs/2612.41446v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.41408",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.24",
+      "published_at": "2026-12-24T18:43:56Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+      "desc": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In other words, if the $n$-fold iterated automorphism group $\\…",
+      "links": [
+        {
+          "label": "arXiv:2612.41408",
+          "url": "https://arxiv.org/abs/2612.41408v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.41381",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.24",
+      "published_at": "2026-12-24T18:29:45Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "A Linear Upper Bound in Paz's Length Conjecture",
+      "desc": "Let $S$ generate the full matrix algebra $M_n(F)$ over an arbitrary field. Its length $\\ell(S)$ is the least $k$ such that products of at most $k$ elements of $S$, including the empty product, span $M_n(F)$. We prove that $\\ell(S)\\le (3/\\sqrt{2})n-2$. We also…",
+      "links": [
+        {
+          "label": "arXiv:2612.41381",
+          "url": "https://arxiv.org/abs/2612.41381v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.41028",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.24",
+      "published_at": "2026-12-24T14:11:57Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "An Unconditional All-$N$ Closed-Form Upper Bound for Finite Sidon Sets, Quantitative Modular Equidistribution, and Symmetric Window-and-Tab…",
+      "desc": "Let $h(N)$ be the maximum size of a Sidon subset of $\\{1,\\dots,N\\}$ (Erdős #30; Green #31; Tao 5a, $C_{5a}:=\\limsup_{N\\to\\infty}(h(N)-\\sqrt{N})/N^{1/4}$). Carter, O'Bryant, and Tao (arXiv:2610.36207v2) proved $C_{5a} \\le \\frac{2\\sqrt{2}}{3}$ via window-and-ta…",
+      "links": [
+        {
+          "label": "arXiv:2612.41028",
+          "url": "https://arxiv.org/abs/2612.41028v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.40701",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.24",
+      "published_at": "2026-12-24T10:01:06Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "Zelinsky's Conjecture for Numbers with at Most Eight Distinct Prime Factors",
+      "desc": "We prove Zelinsky's Conjecture 1 for primitive non-deficient numbers with at most eight distinct prime factors. The proof combines analytic reductions, exact computational certificates and a machine-checked verification in Lean 4 with Mathlib. The Lean proof …",
+      "links": [
+        {
+          "label": "arXiv:2612.40701",
+          "url": "https://arxiv.org/abs/2612.40701v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "anthropic-fm-487d55985d",
+      "source": "anthropics-formal-math",
+      "source_label": "Anthropic 形式化库",
+      "team": "Claude",
+      "date": "11.30",
+      "published_at": "2026-11-30T22:47:28Z",
+      "field": "形式化数学",
+      "grade": "—",
+      "state": "L",
+      "title": "anthropics/formal-math：lattice-papers",
+      "desc": "Merge pull request #66 from anthropics/lattice-papers Add lattices: four papers and their Lean formalization",
+      "links": [
+        {
+          "label": "提交 487d559",
+          "url": "https://github.com/anthropics/formal-math/commit/487d55985d80f85f6b749248c513ec43eae38336"
+        },
+        {
+          "label": "Anthropic 仓库",
+          "url": "https://github.com/anthropics/formal-math"
+        }
+      ],
+      "auto_fetched": true
+    }
+  ]
+}
