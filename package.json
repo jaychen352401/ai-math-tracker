@@ -1,0 +1,16 @@
+{
+  "name": "ai-math-breakthroughs-tracker",
+  "version": "1.0.0",
+  "description": "自动检索更新的 AI 数学突破索引站点（兼容 ChatGPT 检索与 Custom GPT Actions）",
+  "type": "module",
+  "scripts": {
+    "extract": "node scripts/extract-baseline.mjs",
+    "fetch": "node scripts/fetch-updates.mjs",
+    "build": "node scripts/build.mjs",
+    "update": "node scripts/fetch-updates.mjs && node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
