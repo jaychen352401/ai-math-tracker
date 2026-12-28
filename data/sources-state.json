@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-28T17:42:14.149Z",
+  "last_run": "2026-12-28T18:41:40.115Z",
   "sources": {
     "arxiv-ai-math": {
       "name": "arXiv 形式化数学预印本",
@@ -8,16 +8,7 @@
       "latest_ref": "12 scanned",
       "latest_date": "2026-12-24T18:59:11Z",
       "added": 0,
-      "checked_at": "2026-12-28T17:42:03.800Z"
-    },
-    "openai-ten-proofs": {
-      "name": "OpenAI ten-proofs",
-      "url": "https://github.com/openai/ten-proofs",
-      "status": "ok",
-      "latest_ref": "94bc0fe",
-      "latest_date": "2026-08-02T00:22:31Z",
-      "added": 0,
-      "checked_at": "2026-12-28T17:42:03.945Z"
+      "checked_at": "2026-12-28T18:41:39.733Z"
     },
     "openai-NavierStokesAndEuler": {
       "name": "OpenAI NavierStokesAndEuler",
@@ -26,7 +17,33 @@
       "latest_ref": "f9e8bc5",
       "latest_date": "2026-09-10T13:40:53Z",
       "added": 0,
-      "checked_at": "2026-12-28T17:42:03.959Z"
+      "checked_at": "2026-12-28T18:41:39.740Z"
+    },
+    "mit-drew-index": {
+      "name": "Andrew Sutherland 核查索引",
+      "url": "https://math.mit.edu/~drew/",
+      "status": "ok",
+      "dirs": [
+        "abc-lean",
+        "beal",
+        "flt",
+        "alpoge-anon-claude",
+        "abc",
+        "leopoldt",
+        "schanuel",
+        "vojta",
+        "zilber-pink",
+        "erh",
+        "exotic4sphere",
+        "shortgrh",
+        "grh",
+        "openai-bsd",
+        "full-bsd"
+      ],
+      "latest_ref": "13 dirs",
+      "latest_date": "2026-12-28T18:41:39.748Z",
+      "added": 0,
+      "checked_at": "2026-12-28T18:41:39.748Z"
     },
     "openai-math": {
       "name": "OpenAI math 仓库",
@@ -35,7 +52,16 @@
       "latest_ref": "0364b3e",
       "latest_date": "2026-12-27T07:10:00Z",
       "added": 0,
-      "checked_at": "2026-12-28T17:42:03.964Z"
+      "checked_at": "2026-12-28T18:41:39.759Z"
+    },
+    "openai-ten-proofs": {
+      "name": "OpenAI ten-proofs",
+      "url": "https://github.com/openai/ten-proofs",
+      "status": "ok",
+      "latest_ref": "94bc0fe",
+      "latest_date": "2026-08-02T00:22:31Z",
+      "added": 0,
+      "checked_at": "2026-12-28T18:41:39.782Z"
     },
     "anthropics-formal-math": {
       "name": "Anthropic formal-math 仓库",
@@ -44,14 +70,7 @@
       "latest_ref": "6bb031d",
       "latest_date": "2026-12-02T18:16:55Z",
       "added": 0,
-      "checked_at": "2026-12-28T17:42:04.046Z"
-    },
-    "mit-drew-index": {
-      "name": "Andrew Sutherland 核查索引",
-      "url": "https://math.mit.edu/~drew/",
-      "status": "error",
-      "error": "fetch failed",
-      "checked_at": "2026-12-28T17:42:14.149Z"
+      "checked_at": "2026-12-28T18:41:40.115Z"
     }
   }
 }
