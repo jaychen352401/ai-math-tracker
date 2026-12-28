@@ -1,0 +1,2194 @@
+{
+  "schema_version": "1.0",
+  "title": "AI 在数学上的突破｜2026 年 GPT 与 Claude 成果索引",
+  "baseline_date": "2026-12-27",
+  "original_poster_date": "2026-12-20",
+  "total_baseline_entries": 101,
+  "grades": {
+    "SSS": "划时代",
+    "SS": "里程碑",
+    "S": "领域突破",
+    "A": "专项进展",
+    "—": "未分级"
+  },
+  "states": {
+    "L": "公开 Lean",
+    "V": "独立复核",
+    "P": "论文记录",
+    "C": "条件证明",
+    "M": "研究方法",
+    "R": "复核中"
+  },
+  "colors": {
+    "SSS": "#ac2245",
+    "SS": "#67428b",
+    "S": "#1b5f8b",
+    "A": "#263748",
+    "—": "#526170"
+  },
+  "refs": {
+    "3": [
+      "项目 003",
+      "https://github.com/openai/math/blob/main/lean/docs/003.md"
+    ],
+    "8": [
+      "项目 008",
+      "https://github.com/openai/math/blob/main/lean/docs/008.md"
+    ],
+    "28": [
+      "项目 028",
+      "https://github.com/openai/math/blob/main/lean/docs/028.md"
+    ],
+    "32": [
+      "项目 032",
+      "https://github.com/openai/math/blob/main/lean/docs/032.md"
+    ],
+    "39": [
+      "项目 039",
+      "https://github.com/openai/math/blob/main/lean/docs/039.md"
+    ],
+    "47": [
+      "项目 047",
+      "https://github.com/openai/math/blob/main/lean/docs/047.md"
+    ],
+    "72": [
+      "项目 072",
+      "https://github.com/openai/math/blob/main/lean/docs/072.md"
+    ],
+    "75": [
+      "项目 075",
+      "https://github.com/openai/math/blob/main/lean/docs/075.md"
+    ],
+    "79": [
+      "项目 079",
+      "https://github.com/openai/math/blob/main/lean/docs/079.md"
+    ],
+    "87": [
+      "项目 087",
+      "https://github.com/openai/math/blob/main/lean/docs/087.md"
+    ],
+    "91": [
+      "项目 091",
+      "https://github.com/openai/math/blob/main/lean/docs/091.md"
+    ],
+    "102": [
+      "项目 102",
+      "https://github.com/openai/math/blob/main/lean/docs/102.md"
+    ],
+    "103": [
+      "项目 103",
+      "https://github.com/openai/math/blob/main/lean/docs/103.md"
+    ],
+    "143": [
+      "项目 143",
+      "https://github.com/openai/math/blob/main/lean/docs/143.md"
+    ],
+    "155": [
+      "项目 155",
+      "https://github.com/openai/math/blob/main/lean/docs/155.md"
+    ],
+    "156": [
+      "项目 156",
+      "https://github.com/openai/math/blob/main/lean/docs/156.md"
+    ],
+    "157": [
+      "项目 157",
+      "https://github.com/openai/math/blob/main/lean/docs/157.md"
+    ],
+    "158": [
+      "项目 158",
+      "https://github.com/openai/math/blob/main/lean/docs/158.md"
+    ],
+    "165": [
+      "项目 165",
+      "https://github.com/openai/math/blob/main/lean/docs/165.md"
+    ],
+    "173": [
+      "项目 173",
+      "https://github.com/openai/math/blob/main/lean/docs/173.md"
+    ],
+    "179": [
+      "项目 179",
+      "https://github.com/openai/math/blob/main/lean/docs/179.md"
+    ],
+    "181": [
+      "项目 181",
+      "https://github.com/openai/math/blob/main/lean/docs/181.md"
+    ],
+    "196": [
+      "项目 196",
+      "https://github.com/openai/math/blob/main/lean/docs/196.md"
+    ],
+    "199": [
+      "项目 199",
+      "https://github.com/openai/math/blob/main/lean/docs/199.md"
+    ],
+    "241": [
+      "项目 241",
+      "https://github.com/openai/math/blob/main/lean/docs/241.md"
+    ],
+    "242": [
+      "项目 242",
+      "https://github.com/openai/math/blob/main/lean/docs/242.md"
+    ],
+    "248": [
+      "项目 248",
+      "https://github.com/openai/math/blob/main/lean/docs/248.md"
+    ],
+    "251": [
+      "项目 251",
+      "https://github.com/openai/math/blob/main/lean/docs/251.md"
+    ],
+    "269": [
+      "项目 269",
+      "https://github.com/openai/math/blob/main/lean/docs/269.md"
+    ],
+    "342": [
+      "项目 342",
+      "https://github.com/openai/math/blob/main/lean/docs/342.md"
+    ],
+    "350": [
+      "项目 350",
+      "https://github.com/openai/math/blob/main/lean/docs/350.md"
+    ],
+    "362": [
+      "项目 362",
+      "https://github.com/openai/math/blob/main/lean/docs/362.md"
+    ],
+    "378": [
+      "项目 378",
+      "https://github.com/openai/math/blob/main/lean/docs/378.md"
+    ],
+    "379": [
+      "项目 379",
+      "https://github.com/openai/math/blob/main/lean/docs/379.md"
+    ],
+    "380": [
+      "项目 380",
+      "https://github.com/openai/math/blob/main/lean/docs/380.md"
+    ],
+    "381": [
+      "项目 381",
+      "https://github.com/openai/math/blob/main/lean/docs/381.md"
+    ],
+    "382": [
+      "项目 382",
+      "https://github.com/openai/math/blob/main/lean/docs/382.md"
+    ],
+    "383": [
+      "项目 383",
+      "https://github.com/openai/math/blob/main/lean/docs/383.md"
+    ],
+    "384": [
+      "项目 384",
+      "https://github.com/openai/math/blob/main/lean/docs/384.md"
+    ],
+    "385": [
+      "项目 385",
+      "https://github.com/openai/math/blob/main/lean/docs/385.md"
+    ],
+    "386": [
+      "项目 386",
+      "https://github.com/openai/math/blob/main/lean/docs/386.md"
+    ],
+    "387": [
+      "项目 387",
+      "https://github.com/openai/math/blob/main/lean/docs/387.md"
+    ],
+    "log": [
+      "发布记录",
+      "https://github.com/openai/math/blob/main/history.md"
+    ],
+    "open": [
+      "OpenAI",
+      "https://github.com/openai/math"
+    ],
+    "anth": [
+      "Anthropic",
+      "https://github.com/anthropics/formal-math"
+    ],
+    "clay": [
+      "克雷声明",
+      "https://www.claymath.org/news/millennium-prize-problems-update-2/"
+    ],
+    "ten": [
+      "十项进展",
+      "https://github.com/openai/ten-proofs"
+    ],
+    "ns": [
+      "流体项目",
+      "https://github.com/openai/NavierStokesAndEuler"
+    ],
+    "ym": [
+      "工作组",
+      "https://github.com/yang-mills-group/YM"
+    ],
+    "ym1": [
+      "后续研究",
+      "https://arxiv.org/abs/2612.40437"
+    ],
+    "grhnote": [
+      "作者声明",
+      "https://alpo.ge/remark.pdf"
+    ],
+    "cnum": [
+      "证明集",
+      "https://github.com/AndrewVSutherland/alpoge-anon-claude"
+    ],
+    "fr": [
+      "费马项目",
+      "https://github.com/anthropics/fermats-last-theorem"
+    ],
+    "fc": [
+      "流体项目",
+      "https://github.com/tristanbuckmaster/fluid_lean"
+    ],
+    "fcn": [
+      "作者说明",
+      "https://cims.nyu.edu/~tristanb/statement.pdf"
+    ],
+    "unf": [
+      "证明仓库",
+      "https://github.com/tristanbuckmaster/navier-stokes"
+    ],
+    "sump": [
+      "算法论文",
+      "https://arxiv.org/abs/2610.06783"
+    ],
+    "zetap": [
+      "原论文",
+      "https://arxiv.org/abs/2608.13637"
+    ],
+    "glo": [
+      "论文目录",
+      "https://github.com/openai/math/blob/main/CONTENTS.md"
+    ],
+    "u": [
+      "统一上界",
+      "https://github.com/agerko1729/hilbert-16-uniform"
+    ],
+    "l": [
+      "下界项目",
+      "https://github.com/AscendFoam/hilbert16-power-lower-bound-lean"
+    ],
+    "lp": [
+      "原论文",
+      "https://arxiv.org/abs/2611.37789"
+    ],
+    "quad": [
+      "二次系统",
+      "https://github.com/agerko1729/hilbert-16-quadratic"
+    ],
+    "jac": [
+      "后续论文",
+      "https://arxiv.org/abs/2608.00222"
+    ],
+    "unit": [
+      "原始报告",
+      "https://openai.com/index/model-disproves-discrete-geometry-conjecture/"
+    ],
+    "adv": [
+      "工作说明",
+      "https://openai.com/index/ten-advances-in-mathematics/"
+    ],
+    "up": [
+      "版本记录",
+      "https://github.com/openai/math/commit/0364b3e06d1c3b91010358658966a9ae79491f15"
+    ],
+    "zeta": [
+      "零点项目",
+      "https://github.com/anthropics/formal-math/tree/main/zeta23"
+    ],
+    "sum": [
+      "算法项目",
+      "https://github.com/anthropics/formal-math/tree/main/3sum-apsp"
+    ],
+    "vp": [
+      "电路项目",
+      "https://github.com/anthropics/formal-math/tree/main/vp-vnp"
+    ],
+    "isp": [
+      "算子项目",
+      "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces"
+    ],
+    "eth": [
+      "另一路线",
+      "https://github.com/anthropics/formal-math/tree/main/eth"
+    ],
+    "mgrh": [
+      "复核记录",
+      "https://math.mit.edu/~drew/grh/"
+    ],
+    "merh": [
+      "复核记录",
+      "https://math.mit.edu/~drew/erh/"
+    ],
+    "malpoge-anon-claude": [
+      "复核记录",
+      "https://math.mit.edu/~drew/alpoge-anon-claude/"
+    ],
+    "mschanuel": [
+      "复核记录",
+      "https://math.mit.edu/~drew/schanuel/"
+    ],
+    "mleopoldt": [
+      "复核记录",
+      "https://math.mit.edu/~drew/leopoldt/"
+    ],
+    "mbeal": [
+      "复核记录",
+      "https://math.mit.edu/~drew/beal/"
+    ],
+    "mabc": [
+      "复核记录",
+      "https://math.mit.edu/~drew/abc/"
+    ],
+    "mvojta": [
+      "复核记录",
+      "https://math.mit.edu/~drew/vojta/"
+    ],
+    "mzilber-pink": [
+      "复核记录",
+      "https://math.mit.edu/~drew/zilber-pink/"
+    ],
+    "mexotic4sphere": [
+      "复核记录",
+      "https://math.mit.edu/~drew/exotic4sphere/"
+    ],
+    "mopenai-bsd": [
+      "复核记录",
+      "https://math.mit.edu/~drew/openai-bsd/"
+    ],
+    "mfull-bsd": [
+      "核查日志",
+      "https://math.mit.edu/~drew/full-bsd/"
+    ],
+    "mflt": [
+      "复核记录",
+      "https://math.mit.edu/~drew/flt/"
+    ]
+  },
+  "pages": [
+    {
+      "key": "g",
+      "tag": "GPT   /   08 月",
+      "title": "从球堆积到群论：八月的十项进展",
+      "lead": "这批工作既有新构造和反例，也有更精确的上下界。上界排除不可能的规模，下界给出可以达到的规模，二者不能互换。",
+      "foot": "OpenAI 的十项工作均有公开的 Lean 4 项目。这里沿用原图的 GPT 栏名称，实际作者说明指向内部研究模型，不能据此推断是某个公开版 ChatGPT 的能力。",
+      "links": [
+        "ten",
+        "adv"
+      ],
+      "entries": [
+        {
+          "num": 1,
+          "team": "GPT",
+          "date": "08 月",
+          "field": "代数与群论",
+          "grade": "SS",
+          "state": "L",
+          "title": "非索菲克群的构造（non-sofic group）",
+          "desc": "找到不能用有限置换群近似的群，否定了“所有群都能这样近似”的猜想。",
+          "links": [
+            "ten"
+          ],
+          "page": 2,
+          "block": "g",
+          "alias": "非索菲克群 sofic"
+        },
+        {
+          "num": 2,
+          "team": "GPT",
+          "date": "08 月",
+          "field": "代数与群论",
+          "grade": "S",
+          "state": "L",
+          "title": "孔涅刚性猜想的反例",
+          "desc": "在猜想涉及的群中，仅凭群的冯·诺伊曼代数，不能总是还原原来的群。",
+          "links": [
+            "ten"
+          ],
+          "page": 2,
+          "block": "g",
+          "alias": "Connes"
+        },
+        {
+          "num": 3,
+          "team": "GPT",
+          "date": "08 月",
+          "field": "凸几何",
+          "grade": "S",
+          "state": "L",
+          "title": "埃尔哈特体积猜想",
+          "desc": "凸体内部只有一个格点且它恰是重心时，给出各维度都可达到的体积上界。",
+          "links": [
+            "ten"
+          ],
+          "page": 2,
+          "block": "g",
+          "alias": "Ehrhart"
+        },
+        {
+          "num": 4,
+          "team": "GPT",
+          "date": "08 月",
+          "field": "离散几何",
+          "grade": "A",
+          "state": "L",
+          "title": "高维球堆积",
+          "desc": "改进球堆积密度的渐近上界；这并不意味着找到了每一维的最密排列。",
+          "links": [
+            "ten"
+          ],
+          "page": 2,
+          "block": "g",
+          "alias": ""
+        },
+        {
+          "num": 5,
+          "team": "GPT",
+          "date": "08 月",
+          "field": "编码理论",
+          "grade": "A",
+          "state": "L",
+          "title": "二元码与球面码",
+          "desc": "对给定最小距离的码，进一步压低可容纳的码字数上界。",
+          "links": [
+            "ten"
+          ],
+          "page": 2,
+          "block": "g",
+          "alias": ""
+        },
+        {
+          "num": 6,
+          "team": "GPT",
+          "date": "08 月",
+          "field": "计算复杂性",
+          "grade": "A",
+          "state": "L",
+          "title": "算术电路下界",
+          "desc": "提高计算积和式（permanent）所需的算术电路和公式规模下界。",
+          "links": [
+            "ten"
+          ],
+          "page": 2,
+          "block": "g",
+          "alias": ""
+        },
+        {
+          "num": 7,
+          "team": "GPT",
+          "date": "08 月",
+          "field": "量子信息",
+          "grade": "A",
+          "state": "L",
+          "title": "量子博弈的并行重复",
+          "desc": "两人有限量子博弈若不能必胜，多局并行且要求全胜时，成功率呈指数衰减。",
+          "links": [
+            "ten"
+          ],
+          "page": 2,
+          "block": "g",
+          "alias": ""
+        },
+        {
+          "num": 8,
+          "team": "GPT",
+          "date": "08 月",
+          "field": "计算复杂性",
+          "grade": "A",
+          "state": "L",
+          "title": "最近向量问题",
+          "desc": "区分精确求解和近似求解，原图收录的是后者的难度下界。",
+          "links": [
+            "ten"
+          ],
+          "page": 2,
+          "block": "g",
+          "alias": ""
+        },
+        {
+          "num": 9,
+          "team": "GPT",
+          "date": "08 月",
+          "field": "组合数学",
+          "grade": "A",
+          "state": "L",
+          "title": "多色拉姆齐数",
+          "desc": "给出多色三角形拉姆齐数的超指数下界，说明避免单色三角形的图可随颜色数超指数增长。",
+          "links": [
+            "ten"
+          ],
+          "page": 2,
+          "block": "g",
+          "alias": ""
+        },
+        {
+          "num": 10,
+          "team": "GPT",
+          "date": "08 月",
+          "field": "图论",
+          "grade": "A",
+          "state": "L",
+          "title": "极值图论的紧致性与退化度猜想",
+          "desc": "分别给出反例，涉及埃尔德什第 146 和第 180 号问题。",
+          "links": [
+            "ten"
+          ],
+          "page": 2,
+          "block": "g",
+          "alias": ""
+        }
+      ],
+      "n": 2
+    },
+    {
+      "key": "g",
+      "tag": "GPT   /   09—10 月",
+      "title": "流体何时失去光滑性？",
+      "lead": "纳维–斯托克斯方程描述有黏性的流体，欧拉方程描述无黏性的流体。两者还要分别说明是否施加外力。这里的“爆破”指解在有限时间内失去光滑性。",
+      "foot": "有外力的 NS 结果对应克雷问题陈述中的特定反例选项，不能直接推到无外力情形。复乘阿贝尔簇也是一个特定类别，不能把相应结论写成一般霍奇猜想。",
+      "links": [
+        "ns",
+        "clay",
+        "32"
+      ],
+      "entries": [
+        {
+          "num": 11,
+          "team": "GPT",
+          "date": "09 月",
+          "field": "流体力学",
+          "grade": "SSS",
+          "state": "L",
+          "title": "有外力的三维纳维–斯托克斯（NS）方程",
+          "desc": "构造光滑外力下的反例。全空间版本排除动能一致有界的整体光滑解；另有周期版本。",
+          "links": [
+            "ns"
+          ],
+          "page": 3,
+          "block": "g",
+          "alias": "NS Navier-Stokes 纳维斯托克斯"
+        },
+        {
+          "num": 12,
+          "team": "GPT",
+          "date": "09 月",
+          "field": "流体力学",
+          "grade": "SS",
+          "state": "L",
+          "title": "无外力的三维欧拉方程有限时爆破",
+          "desc": "存在光滑、紧支撑的初始速度，使无外力不可压欧拉流在有限时间形成奇点。",
+          "links": [
+            "ns"
+          ],
+          "page": 3,
+          "block": "g",
+          "alias": "Euler"
+        },
+        {
+          "num": 13,
+          "team": "GPT",
+          "date": "10 月",
+          "field": "代数几何",
+          "grade": "SS",
+          "state": "L",
+          "title": "复乘阿贝尔簇的有理霍奇猜想",
+          "desc": "这类复阿贝尔簇上的有理霍奇类可由代数循环表示，覆盖所有维数与余维数。",
+          "links": [
+            "32"
+          ],
+          "page": 3,
+          "block": "g",
+          "alias": "CM Hodge"
+        },
+        {
+          "num": 14,
+          "team": "GPT",
+          "date": "10 月",
+          "field": "计算复杂性",
+          "grade": "SS",
+          "state": "L",
+          "title": "唯一博弈猜想（UGC）",
+          "desc": "形式化了 Khot 提出的猜想，刻画一类约束满足问题中区分两种情形的困难性。",
+          "links": [
+            "102"
+          ],
+          "page": 3,
+          "block": "g",
+          "alias": ""
+        },
+        {
+          "num": 15,
+          "team": "GPT",
+          "date": "10 月",
+          "field": "计算复杂性",
+          "grade": "S",
+          "state": "L",
+          "title": "最大割与顶点覆盖的近似难度",
+          "desc": "给出在最大割中超越经典近似比、在顶点覆盖中优于因子 2 的 NP 困难性结果。",
+          "links": [
+            "102"
+          ],
+          "page": 3,
+          "block": "g",
+          "alias": ""
+        },
+        {
+          "num": 16,
+          "team": "GPT",
+          "date": "10 月",
+          "field": "计算复杂性",
+          "grade": "SS",
+          "state": "L",
+          "title": "对数空间去随机化：L = RL = BPL",
+          "desc": "对数空间的随机判定计算可用确定性对数空间完成，包括单边与双边有界错误。",
+          "links": [
+            "103"
+          ],
+          "page": 3,
+          "block": "g",
+          "alias": "L RL BPL"
+        },
+        {
+          "num": 17,
+          "team": "GPT",
+          "date": "10.26",
+          "field": "计算复杂性",
+          "grade": "SSS",
+          "state": "L",
+          "title": "指数时间假设（ETH）的反例",
+          "desc": "对固定宽度的合取范式，给出次指数时间、多项式空间的精确计数结果。不能据此推出 P = NP。",
+          "links": [
+            "378",
+            "eth"
+          ],
+          "page": 3,
+          "block": "g",
+          "alias": "ETH"
+        },
+        {
+          "num": 18,
+          "team": "GPT",
+          "date": "10 月",
+          "field": "调和分析",
+          "grade": "SS",
+          "state": "L",
+          "title": "各维欧氏波方程的局部光滑猜想",
+          "desc": "给出所有空间维数至少为 2 的估计；相对于临界正则性，允许任意小的正损失。",
+          "links": [
+            "79"
+          ],
+          "page": 3,
+          "block": "g",
+          "alias": ""
+        },
+        {
+          "num": 19,
+          "team": "GPT",
+          "date": "10 月",
+          "field": "调和分析",
+          "grade": "S",
+          "state": "L",
+          "title": "挂谷极大函数与维数猜想",
+          "desc": "把沿许多方向长细管的平均值估计，与包含各方向单位线段的集合具有满维数联系起来。",
+          "links": [
+            "79"
+          ],
+          "page": 3,
+          "block": "g",
+          "alias": ""
+        },
+        {
+          "num": 20,
+          "team": "GPT",
+          "date": "10 月",
+          "field": "调和分析",
+          "grade": "A",
+          "state": "L",
+          "title": "球面限制估计与博赫纳–里斯乘子界",
+          "desc": "由局部光滑估计得到相应严格范围内的界，不自动包含所有端点。",
+          "links": [
+            "79"
+          ],
+          "page": 3,
+          "block": "g",
+          "alias": ""
+        }
+      ],
+      "n": 3
+    },
+    {
+      "key": "g",
+      "tag": "GPT   /   11 月—12 月 04 日",
+      "title": "矩阵乘法、线性规划与四维球面",
+      "lead": "矩阵乘法指数描述规模增大时运算次数如何增长；强多项式时间则关注运算步数是否只由问题维数控制。这些理论界不能直接当作硬件实测速度。",
+      "foot": "四维反例针对光滑结构，和此前解决的三维庞加莱猜想不同。Andrew Sutherland 的复核页分别列出 12 月 4 日的 OpenAI 版本和 7 日的 Anthropic 版本。",
+      "links": [
+        "mexotic4sphere",
+        "379",
+        "380"
+      ],
+      "entries": [
+        {
+          "num": 21,
+          "team": "GPT",
+          "date": "11 月",
+          "field": "数学物理",
+          "grade": "SS",
+          "state": "V",
+          "title": "杨–米尔斯理论的存在性进展",
+          "desc": "工作组认可从四维格点规范理论的标度极限构造量子场论的结果。尚未给出质量间隙，未覆盖完整千禧年问题。",
+          "links": [
+            "ym",
+            "ym1"
+          ],
+          "page": 4,
+          "block": "g",
+          "alias": "Yang-Mills 质量间隙"
+        },
+        {
+          "num": 22,
+          "team": "GPT",
+          "date": "11 月",
+          "field": "计算复杂性",
+          "grade": "SS",
+          "state": "L",
+          "title": "矩阵乘法指数 ω = 9/4",
+          "desc": "在各域上的算术运算模型中给出相匹配的上下界；指数是渐近定义，并非每个规模的精确次数。",
+          "links": [
+            "379"
+          ],
+          "page": 4,
+          "block": "g",
+          "alias": "矩阵乘法 指数"
+        },
+        {
+          "num": 23,
+          "team": "GPT",
+          "date": "11 月",
+          "field": "优化",
+          "grade": "SS",
+          "state": "L",
+          "title": "强多项式时间线性规划",
+          "desc": "对有理系数线性规划，运算步数由变量和约束数量的多项式控制，另对存储位长给出界。",
+          "links": [
+            "380"
+          ],
+          "page": 4,
+          "block": "g",
+          "alias": ""
+        },
+        {
+          "num": 24,
+          "team": "GPT",
+          "date": "11 月",
+          "field": "计算复杂性",
+          "grade": "SS",
+          "state": "M",
+          "title": "欧氏张量几何",
+          "desc": "把张量的不变量与欧氏空间中的距离等几何量联系起来，用于复杂性分析；部分结论已形式化。",
+          "links": [
+            "379"
+          ],
+          "page": 4,
+          "block": "g",
+          "alias": "tensor"
+        },
+        {
+          "num": 25,
+          "team": "GPT",
+          "date": "11 月",
+          "field": "组合数学",
+          "grade": "S",
+          "state": "L",
+          "title": "向日葵猜想的指数界",
+          "desc": "固定花瓣数后，集合族的规模超过关于集合大小的指数阈值，就含有两两交集相同的子族。",
+          "links": [
+            "379"
+          ],
+          "page": 4,
+          "block": "g",
+          "alias": ""
+        },
+        {
+          "num": 26,
+          "team": "GPT",
+          "date": "11 月",
+          "field": "计算复杂性",
+          "grade": "S",
+          "state": "L",
+          "title": "瓦利安特层级：VF ⊊ VBP ⊊ VP",
+          "desc": "区分多项式规模算术公式、分支程序和一般算术电路的表达能力。VP 与 VNP 另列。",
+          "links": [
+            "379"
+          ],
+          "page": 4,
+          "block": "g",
+          "alias": "Valiant"
+        },
+        {
+          "num": 27,
+          "team": "GPT",
+          "date": "11 月",
+          "field": "计算复杂性",
+          "grade": "A",
+          "state": "L",
+          "title": "有限傅里叶变换的电路复杂度",
+          "desc": "在线性门模型中，给出有限阿贝尔群正、逆变换的下界和接近匹配的上界。",
+          "links": [
+            "379"
+          ],
+          "page": 4,
+          "block": "g",
+          "alias": ""
+        },
+        {
+          "num": 28,
+          "team": "GPT",
+          "date": "11 月",
+          "field": "计算复杂性",
+          "grade": "A",
+          "state": "L",
+          "title": "整数乘法的时间界",
+          "desc": "多带图灵机上的上界不依赖猜想；对应下界需要弱 ETH，不能与上月的标准 ETH 混用。",
+          "links": [
+            "379"
+          ],
+          "page": 4,
+          "block": "g",
+          "alias": ""
+        },
+        {
+          "num": 29,
+          "team": "GPT",
+          "date": "11 月",
+          "field": "优化",
+          "grade": "A",
+          "state": "L",
+          "title": "多面体图直径的超多项式下界",
+          "desc": "构造一族有理简单多面体，沿边最短路的最大长度超过面数的任意固定多项式。",
+          "links": [
+            "380"
+          ],
+          "page": 4,
+          "block": "g",
+          "alias": ""
+        },
+        {
+          "num": 30,
+          "team": "GPT",
+          "date": "12.04",
+          "field": "几何与拓扑",
+          "grade": "SS",
+          "state": "V",
+          "title": "四维光滑庞加莱猜想的反例",
+          "desc": "构造与标准四维球面同胚、却不微分同胚的光滑流形。两种意义下的“相同”由此分开。",
+          "links": [
+            "mexotic4sphere",
+            "381"
+          ],
+          "page": 4,
+          "block": "g",
+          "alias": "Poincare Poincaré 异常四维球面"
+        }
+      ],
+      "n": 4
+    },
+    {
+      "key": "g",
+      "tag": "GPT   /   12 月 12—14 日",
+      "title": "从素数分布到超越数",
+      "lead": "这些结果回答三类问题：L 函数的零点在哪里？方程的有理数解能否被有效地限制？π、e 和特殊函数值之间能否存在非平凡的代数关系？",
+      "foot": "多项成果共用同一数学工具。原图将“算术张量几何”按影响列出，而非单独计算首发。复核仅对应链接给出的形式命题，不涵盖相关手稿的所有一般结论。",
+      "links": [
+        "merh",
+        "mschanuel",
+        "mleopoldt"
+      ],
+      "entries": [
+        {
+          "num": 31,
+          "team": "GPT",
+          "date": "12.12",
+          "field": "解析数论",
+          "grade": "SSS",
+          "state": "V",
+          "title": "扩展黎曼猜想（ERH）",
+          "desc": "所有数域的戴德金 ζ 函数在临界带内的零点实部均为 1/2；有理数域给出经典 RH。",
+          "links": [
+            "merh",
+            "384"
+          ],
+          "page": 5,
+          "block": "g",
+          "alias": "ERH 黎曼猜想 黎曼假设 Riemann Dedekind"
+        },
+        {
+          "num": 32,
+          "team": "GPT",
+          "date": "12.12",
+          "field": "算术几何",
+          "grade": "SSS",
+          "state": "V",
+          "title": "沃伊塔猜想的有效形式",
+          "desc": "给出有界次数点的截断高度不等式，可计算例外集和常数。",
+          "links": [
+            "mvojta",
+            "383"
+          ],
+          "page": 5,
+          "block": "g",
+          "alias": "Vojta"
+        },
+        {
+          "num": 33,
+          "team": "GPT",
+          "date": "12.12",
+          "field": "数论",
+          "grade": "SS",
+          "state": "V",
+          "title": "有效 abc 猜想",
+          "desc": "对互素正整数 a + b = c，用 a、b、c 的不同素因子之积控制 c 的大小，并给出显式常数界。",
+          "links": [
+            "mabc",
+            "383"
+          ],
+          "page": 5,
+          "block": "g",
+          "alias": ""
+        },
+        {
+          "num": 34,
+          "team": "GPT",
+          "date": "12.12",
+          "field": "算术几何",
+          "grade": "SS",
+          "state": "V",
+          "title": "强邦别里–朗猜想",
+          "desc": "一般型簇上，排除几何例外集后，在相应有限生成域上的有理点只有有限多个。",
+          "links": [
+            "mvojta",
+            "383"
+          ],
+          "page": 5,
+          "block": "g",
+          "alias": "Bombieri Lang"
+        },
+        {
+          "num": 35,
+          "team": "GPT",
+          "date": "12.12",
+          "field": "算术几何",
+          "grade": "S",
+          "state": "V",
+          "title": "混合志村簇的有效齐尔伯–平克猜想",
+          "desc": "给出最优子簇的可计算次数界与列举结果。",
+          "links": [
+            "mzilber-pink",
+            "383"
+          ],
+          "page": 5,
+          "block": "g",
+          "alias": "Zilber Pink"
+        },
+        {
+          "num": 36,
+          "team": "GPT",
+          "date": "12.12",
+          "field": "超越数论",
+          "grade": "SSS",
+          "state": "V",
+          "title": "沙努尔猜想（Schanuel）",
+          "desc": "限制复数及其指数值之间的代数关系；特别推出 e 与 π 代数独立。",
+          "links": [
+            "mschanuel",
+            "382"
+          ],
+          "page": 5,
+          "block": "g",
+          "alias": "Schanuel"
+        },
+        {
+          "num": 37,
+          "team": "GPT",
+          "date": "12.12",
+          "field": "超越数论",
+          "grade": "SSS",
+          "state": "M",
+          "title": "算术张量几何",
+          "desc": "用于研究周期、超越性和代数独立性。一般张量界不在该组形式化核查的完整覆盖范围内。",
+          "links": [
+            "382",
+            "log"
+          ],
+          "page": 5,
+          "block": "g",
+          "alias": ""
+        },
+        {
+          "num": 38,
+          "team": "GPT",
+          "date": "12.12",
+          "field": "超越数论",
+          "grade": "SS",
+          "state": "V",
+          "title": "奇数 ζ 值与 π 的代数独立性",
+          "desc": "π、ζ(3)、ζ(5) 等任意有限组之间不存在非零有理系数多项式关系。",
+          "links": [
+            "mleopoldt",
+            "382"
+          ],
+          "page": 5,
+          "block": "g",
+          "alias": "zeta"
+        },
+        {
+          "num": 39,
+          "team": "GPT",
+          "date": "12.12",
+          "field": "超越数论",
+          "grade": "S",
+          "state": "V",
+          "title": "p 进沙努尔猜想",
+          "desc": "涉及每个素数 p，在 p 进指数函数的收敛开圆盘内建立相应超越次数下界。",
+          "links": [
+            "mleopoldt",
+            "382"
+          ],
+          "page": 5,
+          "block": "g",
+          "alias": ""
+        },
+        {
+          "num": 40,
+          "team": "GPT",
+          "date": "12.12",
+          "field": "超越数论",
+          "grade": "S",
+          "state": "V",
+          "title": "四指数猜想",
+          "desc": "两组复数，每组两数在有理数域上线性无关。把两组数交叉相乘后取指数，四个值中至少一个是超越数。",
+          "links": [
+            "mschanuel",
+            "382"
+          ],
+          "page": 5,
+          "block": "g",
+          "alias": ""
+        },
+        {
+          "num": 41,
+          "team": "GPT",
+          "date": "12.12",
+          "field": "数论",
+          "grade": "S",
+          "state": "V",
+          "title": "利奥波尔特猜想（Leopoldt）",
+          "desc": "给出数域单位在 p 进对数映射下的预期秩，适用于每个素数 p。",
+          "links": [
+            "mleopoldt",
+            "382"
+          ],
+          "page": 5,
+          "block": "g",
+          "alias": "Leopoldt"
+        },
+        {
+          "num": 42,
+          "team": "GPT",
+          "date": "12.12",
+          "field": "超越数论",
+          "grade": "A",
+          "state": "V",
+          "title": "多重 ζ 值的霍夫曼基与扎吉尔维数公式",
+          "desc": "以指标只含 2 和 3 的多重 ζ 值构造基，并确定各权重空间的维数。",
+          "links": [
+            "mleopoldt",
+            "382"
+          ],
+          "page": 5,
+          "block": "g",
+          "alias": ""
+        },
+        {
+          "num": 43,
+          "team": "GPT",
+          "date": "12.14",
+          "field": "数论",
+          "grade": "SS",
+          "state": "V",
+          "title": "比尔猜想（Beal）",
+          "desc": "正整数满足 Aˣ + Bʸ = Cᶻ 且整数指数 x、y、z 均大于 2 时，三个底数必有公素因子。",
+          "links": [
+            "mbeal",
+            "385"
+          ],
+          "page": 5,
+          "block": "g",
+          "alias": ""
+        }
+      ],
+      "n": 5
+    },
+    {
+      "key": "g",
+      "tag": "GPT   /   12 月 20 日  +  后续",
+      "title": "BSD 猜想：秩与首项系数",
+      "lead": "把 L 函数在 s = 1 附近展开。第一个非零项出现在哪一阶？它的系数是多少？BSD 的秩等式回答第一问，完整公式还要回答第二问。",
+      "foot": "日期分三层：第 386 组手稿署 12 月 19 日，原图按 20 日收录；第 387 组手稿署 25 日，仓库于 27 日合并。新增内容不回填原图。复核进度以页面标注的 UTC 时间为准。",
+      "links": [
+        "log",
+        "up",
+        "clay"
+      ],
+      "entries": [
+        {
+          "num": 44,
+          "team": "GPT",
+          "date": "12.20",
+          "field": "算术几何",
+          "grade": "SSS",
+          "state": "V",
+          "title": "伯奇–斯温纳顿–戴尔（BSD）秩猜想",
+          "desc": "对有理数域上的椭圆曲线，有理点群的秩等于 L 函数在 1 处的消失阶。此版未覆盖一般首项系数。",
+          "links": [
+            "mopenai-bsd",
+            "386"
+          ],
+          "page": 6,
+          "block": "g",
+          "alias": "BSD Birch Swinnerton Dyer"
+        },
+        {
+          "num": 45,
+          "team": "GPT",
+          "date": "12.20",
+          "field": "解析数论",
+          "grade": "SSS",
+          "state": "V",
+          "title": "椭圆曲线 L 函数的黎曼猜想",
+          "desc": "对有理数域上的椭圆曲线，按算术归一化，非平凡零点的实部为 1。这里不计更高对称幂。",
+          "links": [
+            "mopenai-bsd",
+            "386"
+          ],
+          "page": 6,
+          "block": "g",
+          "alias": "RH BSD Riemann"
+        },
+        {
+          "num": 46,
+          "team": "GPT",
+          "date": "12.20",
+          "field": "算术几何",
+          "grade": "SSS",
+          "state": "M",
+          "title": "合成相交理论",
+          "desc": "原图如此命名：用同余条件比较不同素数下的点数。这是共同证明工具，不作为第三项独立定理计数。",
+          "links": [
+            "386",
+            "log"
+          ],
+          "page": 6,
+          "block": "g",
+          "alias": "BSD"
+        },
+        {
+          "num": 47,
+          "team": "GPT",
+          "date": "12.20",
+          "field": "算术几何",
+          "grade": "SS",
+          "state": "V",
+          "title": "泰特–沙法列维奇群的有限性",
+          "desc": "在数域上，对任意阿贝尔簇，相应的泰特–沙法列维奇群为有限群。",
+          "links": [
+            "mopenai-bsd",
+            "386"
+          ],
+          "page": 6,
+          "block": "g",
+          "alias": "BSD Sha"
+        },
+        {
+          "num": 48,
+          "team": "GPT",
+          "date": "12.20",
+          "field": "算术几何",
+          "grade": "SS",
+          "state": "V",
+          "title": "整体函数域上的完整 BSD 公式",
+          "desc": "对整体函数域上的阿贝尔簇，已有秩与首项系数两部分。基域与此前的有理数域不同。",
+          "links": [
+            "mopenai-bsd",
+            "386"
+          ],
+          "page": 6,
+          "block": "g",
+          "alias": "BSD"
+        },
+        {
+          "num": 49,
+          "team": "GPT",
+          "date": "12.20",
+          "field": "算术几何",
+          "grade": "S",
+          "state": "V",
+          "title": "除子泰特猜想的低维情形",
+          "desc": "有限域上维数不超过 2 的光滑射影概形，形式化覆盖有理和整系数版本。",
+          "links": [
+            "mopenai-bsd",
+            "386"
+          ],
+          "page": 6,
+          "block": "g",
+          "alias": "BSD Tate"
+        },
+        {
+          "num": 50,
+          "team": "GPT",
+          "date": "12.27",
+          "field": "算术几何",
+          "grade": "—",
+          "state": "R",
+          "title": "图后更新：数域上阿贝尔簇的完整 BSD 公式",
+          "desc": "第 387 组公开了含首项系数的更强命题与 Lean 证明。12 月 27 日 17:27 UTC 的核查快照仍在运行。",
+          "links": [
+            "mfull-bsd",
+            "387",
+            "up"
+          ],
+          "page": 6,
+          "block": "new",
+          "alias": "BSD 12.25"
+        }
+      ],
+      "n": 6
+    },
+    {
+      "key": "c",
+      "tag": "CLAUDE   /   08—11 月",
+      "title": "从部分零点到整条临界线",
+      "lead": "八月的结果统计“既是单零点又在临界线上”的零点比例。十一月的 RH 结果讨论全部非平凡零点的位置，却没有说它们都是单零点。",
+      "foot": "算法一项由 Claude 找到核心算法，Josh Alman 和 Virginia Vassilevska Williams 撰写论文并承担学术责任。下列指数取自形式化项目列出的精细版本，适用于多项式大小的整数输入。",
+      "links": [
+        "sump",
+        "sum",
+        "mgrh"
+      ],
+      "entries": [
+        {
+          "num": 51,
+          "team": "Claude",
+          "date": "08 月",
+          "field": "解析数论",
+          "grade": "S",
+          "state": "L",
+          "title": "临界线上的单零点占比",
+          "desc": "以黎曼 ζ 函数全部非平凡零点为基数，既在临界线上又是单零点的比例，渐近下极限至少为 2/3。",
+          "links": [
+            "zeta",
+            "zetap"
+          ],
+          "page": 7,
+          "block": "c",
+          "alias": "黎曼猜想 zeta 临界线"
+        },
+        {
+          "num": 52,
+          "team": "Claude",
+          "date": "09.04",
+          "field": "形式化数学",
+          "grade": "S",
+          "state": "V",
+          "title": "费马大定理的 Lean 形式化",
+          "desc": "把沿 Frey、Serre、Ribet、Wiles 和 Taylor–Wiles 路线的已有证明转成可机检代码，并非首次证明。",
+          "links": [
+            "mflt",
+            "fr"
+          ],
+          "page": 7,
+          "block": "c",
+          "alias": "FLT Fermat"
+        },
+        {
+          "num": 53,
+          "team": "Claude",
+          "date": "09 月",
+          "field": "流体力学",
+          "grade": "SS",
+          "state": "L",
+          "title": "有外力的三维欧拉方程有限时爆破",
+          "desc": "Alpöge、Buckmaster 借助模型，把已有的外力构造思路推进到光滑外力。与无外力版本分列。",
+          "links": [
+            "fc",
+            "fcn"
+          ],
+          "page": 7,
+          "block": "c",
+          "alias": "Euler"
+        },
+        {
+          "num": 54,
+          "team": "Claude",
+          "date": "09 月",
+          "field": "流体力学",
+          "grade": "A",
+          "state": "L",
+          "title": "受迫多孔介质方程与布辛涅斯克方程",
+          "desc": "同一合作还给出不可压多孔介质和布辛涅斯克两类方程在光滑外力下的爆破构造。",
+          "links": [
+            "fc",
+            "fcn"
+          ],
+          "page": 7,
+          "block": "c",
+          "alias": "Boussinesq"
+        },
+        {
+          "num": 55,
+          "team": "Claude",
+          "date": "10 月",
+          "field": "算法设计",
+          "grade": "SS",
+          "state": "L",
+          "title": "整数三数之和（3SUM）",
+          "desc": "在字长 RAM 模型中，对多项式大小的整数判定是否有三数之和为零，时间上界为 O(n^1.9992)，指数严格小于 2。",
+          "links": [
+            "sum",
+            "sump"
+          ],
+          "page": 7,
+          "block": "c",
+          "alias": "Alman 三数之和"
+        },
+        {
+          "num": 56,
+          "team": "Claude",
+          "date": "10 月",
+          "field": "算法设计",
+          "grade": "SS",
+          "state": "L",
+          "title": "全点对最短路径（APSP）",
+          "desc": "对整数权值大小受多项式控制的图，形式化项目给出 O(n^2.99942) 的时间上界，突破三次方。",
+          "links": [
+            "sum",
+            "sump"
+          ],
+          "page": 7,
+          "block": "c",
+          "alias": "APSP"
+        },
+        {
+          "num": 57,
+          "team": "Claude",
+          "date": "11.20",
+          "field": "解析数论",
+          "grade": "SSS",
+          "state": "V",
+          "title": "黎曼猜想（RH）",
+          "desc": "Alpöge 与 Claude 合作。关于黎曼 ζ 函数非平凡零点实部均为 1/2 的 Lean 证明有独立复核记录。",
+          "links": [
+            "mgrh",
+            "grhnote"
+          ],
+          "page": 7,
+          "block": "c",
+          "alias": "黎曼假设 Riemann RH"
+        },
+        {
+          "num": 58,
+          "team": "Claude",
+          "date": "11.20",
+          "field": "解析数论",
+          "grade": "SSS",
+          "state": "V",
+          "title": "广义黎曼猜想（GRH，狄利克雷情形）",
+          "desc": "把零点位置结论扩展到狄利克雷 L 函数。这里的 GRH 不指所有可能的 L 函数。",
+          "links": [
+            "mgrh",
+            "grhnote"
+          ],
+          "page": 7,
+          "block": "c",
+          "alias": "黎曼假设 Dirichlet GRH"
+        }
+      ],
+      "n": 7
+    },
+    {
+      "key": "c",
+      "tag": "CLAUDE   /   11—12 月",
+      "title": "从方程爆破到算术几何",
+      "lead": "同样是公开代码，所证明的命题可以不同。有的证明没有额外前提；有的证明是“若能给出某类对象，就能推出结论”，所需对象仍要单独检查。",
+      "foot": "12 月的数论工作由 Levent Alpöge、匿名合作者与 Claude 完成。7 日公布命题，12 日发布证明包。以下数论六项可在 41 条命题的可读版及其独立检查记录中定位。",
+      "links": [
+        "unf",
+        "cnum",
+        "malpoge-anon-claude"
+      ],
+      "entries": [
+        {
+          "num": 59,
+          "team": "Claude",
+          "date": "11 月",
+          "field": "流体力学",
+          "grade": "SS",
+          "state": "C",
+          "title": "无外力三维 NS 爆破的条件证明",
+          "desc": "Alpöge 和 Buckmaster 的 Lean 证明依赖特定自相似剖面。仓库未附数值证书与区间计算，故只列条件结论。",
+          "links": [
+            "unf"
+          ],
+          "page": 8,
+          "block": "c",
+          "alias": "纳维斯托克斯 Navier Stokes NS"
+        },
+        {
+          "num": 60,
+          "team": "Claude",
+          "date": "11.23",
+          "field": "计算复杂性",
+          "grade": "SS",
+          "state": "L",
+          "title": "代数复杂性类 VP ≠ VNP",
+          "desc": "以哈密顿回路多项式等给出算术电路下界，分离任意域上的两个代数复杂性类。不同于 P 与 NP。",
+          "links": [
+            "vp",
+            "379"
+          ],
+          "page": 8,
+          "block": "c",
+          "alias": "VP VNP P NP"
+        },
+        {
+          "num": 61,
+          "team": "Claude",
+          "date": "12.02",
+          "field": "泛函分析",
+          "grade": "SS",
+          "state": "L",
+          "title": "希尔伯特空间不变子空间问题的反例",
+          "desc": "在可分无限维复希尔伯特空间上构造有界线性算子，其闭不变子空间只有零空间与整个空间。",
+          "links": [
+            "isp"
+          ],
+          "page": 8,
+          "block": "c",
+          "alias": "invariant subspace"
+        },
+        {
+          "num": 62,
+          "team": "Claude",
+          "date": "12 月中",
+          "field": "数论",
+          "grade": "SS",
+          "state": "V",
+          "title": "阿廷全纯性猜想",
+          "desc": "非平凡不可约表示对应的阿廷 L 函数全纯，涉及由数域对称性构造的函数。",
+          "links": [
+            "malpoge-anon-claude",
+            "cnum"
+          ],
+          "page": 8,
+          "block": "c",
+          "alias": "Artin"
+        },
+        {
+          "num": 63,
+          "team": "Claude",
+          "date": "12 月中",
+          "field": "数论",
+          "grade": "SS",
+          "state": "V",
+          "title": "戴德金猜想",
+          "desc": "研究数域扩张中两个戴德金 ζ 函数之商，结论是商可延拓为整函数。",
+          "links": [
+            "malpoge-anon-claude",
+            "cnum"
+          ],
+          "page": 8,
+          "block": "c",
+          "alias": "Dedekind"
+        },
+        {
+          "num": 64,
+          "team": "Claude",
+          "date": "12 月中",
+          "field": "算术几何",
+          "grade": "S",
+          "state": "V",
+          "title": "有效莫德尔定理",
+          "desc": "对定义在数域上的高亏格曲线，把有理点只有有限多个推进到具有可计算界的形式。",
+          "links": [
+            "malpoge-anon-claude",
+            "cnum"
+          ],
+          "page": 8,
+          "block": "c",
+          "alias": "Mordell"
+        },
+        {
+          "num": 65,
+          "team": "Claude",
+          "date": "12 月中",
+          "field": "数论",
+          "grade": "S",
+          "state": "V",
+          "title": "有效罗斯定理",
+          "desc": "给出用有理数高精度逼近代数无理数时的有效限制，使例外情形可以定量控制。",
+          "links": [
+            "malpoge-anon-claude",
+            "cnum"
+          ],
+          "page": 8,
+          "block": "c",
+          "alias": "Roth"
+        },
+        {
+          "num": 66,
+          "team": "Claude",
+          "date": "12 月中",
+          "field": "算术几何",
+          "grade": "S",
+          "state": "V",
+          "title": "斯皮罗猜想（Szpiro）",
+          "desc": "用椭圆曲线的导子约束其最小判别式的大小，联系曲线坏约化的范围和程度。",
+          "links": [
+            "malpoge-anon-claude",
+            "cnum"
+          ],
+          "page": 8,
+          "block": "c",
+          "alias": "Szpiro"
+        },
+        {
+          "num": 67,
+          "team": "Claude",
+          "date": "12 月中",
+          "field": "算术几何",
+          "grade": "S",
+          "state": "V",
+          "title": "塞尔一致性问题",
+          "desc": "研究非复乘椭圆曲线的模素数伽罗瓦表示，给出不随具体曲线变化的一致阈值。",
+          "links": [
+            "malpoge-anon-claude",
+            "cnum"
+          ],
+          "page": 8,
+          "block": "c",
+          "alias": "Serre"
+        }
+      ],
+      "n": 8
+    },
+    {
+      "key": "h",
+      "tag": "专题   /   希尔伯特第 16 问题 · 第二部分",
+      "title": "平面上最多有多少个极限环？",
+      "lead": "极限环是孤立的闭合轨道。H(d) 表示次数不超过 d 的平面多项式向量场中极限环数量的上确界。一个特例的精确值、一般下界与统一有限性是三种不同答案。",
+      "foot": "前四条属于极限环专题。末两条沿用原图的补记：保留原发现团队，不把后来由其他人完成的形式化算作该团队的 Lean 首发。日期依原图，未据此裁定优先权。",
+      "links": [
+        "143",
+        "l",
+        "quad",
+        "u"
+      ],
+      "entries": [
+        {
+          "num": 68,
+          "team": "GPT",
+          "date": "10 月",
+          "field": "动力系统",
+          "grade": "S",
+          "state": "L",
+          "title": "五次利纳尔系统：最多两个极限环",
+          "desc": "对于 x′ = y − F(x)、y′ = −x，F 的次数不超过 5 时，上界是 2 且可以达到。并非所有五次系统。",
+          "links": [
+            "143"
+          ],
+          "page": 9,
+          "block": "h",
+          "alias": "Hilbert 希尔伯特 极限环"
+        },
+        {
+          "num": 69,
+          "team": "GPT",
+          "date": "11 月",
+          "field": "动力系统",
+          "grade": "S",
+          "state": "L",
+          "title": "一般下界：H(d) ≥ c d^2.221004",
+          "desc": "刘、秦、孙与 GPT 合作。存在 c > 0，次数充分大时成立。",
+          "links": [
+            "l",
+            "lp"
+          ],
+          "page": 9,
+          "block": "h",
+          "alias": "Hilbert 希尔伯特 极限环"
+        },
+        {
+          "num": 70,
+          "team": "GPT",
+          "date": "12 月",
+          "field": "动力系统",
+          "grade": "SS",
+          "state": "L",
+          "title": "二次系统的精确值：H(2) = 4",
+          "desc": "Gerko 与 Codex 的项目给出上界和达到上界的例子。四个极限环分成围绕两个平衡点的 3 + 1 布局。",
+          "links": [
+            "quad"
+          ],
+          "page": 9,
+          "block": "h",
+          "alias": "Hilbert 希尔伯特 极限环"
+        },
+        {
+          "num": 71,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "动力系统",
+          "grade": "—",
+          "state": "L",
+          "title": "每个固定次数都有统一有限上界",
+          "desc": "OpenAI 先给出一般有限性证明，Gerko 另发 Lean 项目。得到有限上界，不等于知道每个次数下的最优值。",
+          "links": [
+            "u",
+            "glo"
+          ],
+          "page": 9,
+          "block": "h",
+          "alias": "Hilbert 希尔伯特 极限环"
+        },
+        {
+          "num": 72,
+          "team": "GPT",
+          "date": "05 月",
+          "field": "离散几何",
+          "grade": "—",
+          "state": "P",
+          "title": "补记：埃尔德什单位距离猜想的反例",
+          "desc": "OpenAI 报告平面点集确定的单位距离点对数可超出原猜想的渐近限制。区别于平面染色问题。",
+          "links": [
+            "unit"
+          ],
+          "page": 9,
+          "block": "extra",
+          "alias": "Erdos"
+        },
+        {
+          "num": 73,
+          "team": "Claude",
+          "date": "07.20",
+          "field": "代数几何",
+          "grade": "—",
+          "state": "P",
+          "title": "补记：雅可比猜想的三维反例",
+          "desc": "原图把 Alpöge 与 Claude 的结果记为 7 月 20 日，后续论文记为 19 日。反例适用于三维及以上，不含二维。",
+          "links": [
+            "jac"
+          ],
+          "page": 9,
+          "block": "extra",
+          "alias": "Jacobian"
+        }
+      ],
+      "n": 9
+    },
+    {
+      "key": "a",
+      "tag": "GPT   /   按领域补充  01",
+      "title": "数论、代数几何与图论",
+      "lead": "原图的补充区没有逐项标注月份。本页及后两页以领域编排，保留原图等级。每条的项目编号都对应 OpenAI 公开目录中一组论文的形式化范围。",
+      "foot": "同一组手稿可能有多个结论。例如编号 165 同时包含两类交叉数问题。这里为了方便查找分列，不用条目数代表独立论文数或获认可的定理数。",
+      "links": [
+        "open",
+        "glo"
+      ],
+      "entries": [
+        {
+          "num": 74,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "解析数论",
+          "grade": "SS",
+          "state": "L",
+          "title": "排除朗道–西格尔零点",
+          "desc": "对实本原狄利克雷特征，统一排除极靠近 1 的例外实零点。该结论本身弱于完整 GRH。",
+          "links": [
+            "3"
+          ],
+          "page": 10,
+          "block": "a",
+          "alias": ""
+        },
+        {
+          "num": 75,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "代数几何",
+          "grade": "S",
+          "state": "L",
+          "title": "永田猜想（Nagata）",
+          "desc": "对通过至少十个极一般复平面点的曲线，建立曲线次数与各点重数总和之间的严格不等式。",
+          "links": [
+            "39"
+          ],
+          "page": 10,
+          "block": "a",
+          "alias": ""
+        },
+        {
+          "num": 76,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "数论",
+          "grade": "S",
+          "state": "L",
+          "title": "高斯素数壕沟问题",
+          "desc": "任给步长上限，都不能沿互异的高斯素数无限走下去；相应图的各连通分量有统一大小界。",
+          "links": [
+            "28"
+          ],
+          "page": 10,
+          "block": "a",
+          "alias": ""
+        },
+        {
+          "num": 77,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "代数几何",
+          "grade": "S",
+          "state": "L",
+          "title": "复仿射空间的消去反例",
+          "desc": "存在不同于四维仿射空间的复代数簇，与一条仿射直线做乘积后却同构于五维仿射空间。",
+          "links": [
+            "47"
+          ],
+          "page": 10,
+          "block": "a",
+          "alias": ""
+        },
+        {
+          "num": 78,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "代数与群论",
+          "grade": "A",
+          "state": "L",
+          "title": "德利涅–德林费尔德猜想",
+          "desc": "相应有理李代数由权重 3、5、7 等各奇数权重上的一个元素自由生成。",
+          "links": [
+            "8"
+          ],
+          "page": 10,
+          "block": "a",
+          "alias": ""
+        },
+        {
+          "num": 79,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "图论",
+          "grade": "SS",
+          "state": "L",
+          "title": "哈德维格猜想的反例",
+          "desc": "构造反例使着色所需颜色数大于能作为其子式的最大完全图的阶数，且反例规模可以任意大。",
+          "links": [
+            "157"
+          ],
+          "page": 10,
+          "block": "a",
+          "alias": ""
+        },
+        {
+          "num": 80,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "图论",
+          "grade": "S",
+          "state": "L",
+          "title": "完全图交叉数公式",
+          "desc": "确定在平面上画出完全图时，至少需要多少个边交叉点，匹配经典的候选公式。",
+          "links": [
+            "165"
+          ],
+          "page": 10,
+          "block": "a",
+          "alias": ""
+        },
+        {
+          "num": 81,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "图论",
+          "grade": "S",
+          "state": "L",
+          "title": "完全二部图交叉数公式",
+          "desc": "给出两组顶点之间两两相连时，平面画法中边交叉点数的精确最小值。",
+          "links": [
+            "165"
+          ],
+          "page": 10,
+          "block": "a",
+          "alias": ""
+        },
+        {
+          "num": 82,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "图论",
+          "grade": "S",
+          "state": "L",
+          "title": "西摩第二邻域猜想",
+          "desc": "每个非空有限定向图都有一个顶点，从它出发有向距离恰为 2 的点数不少于距离为 1 的点数。",
+          "links": [
+            "173"
+          ],
+          "page": 10,
+          "block": "a",
+          "alias": ""
+        },
+        {
+          "num": 83,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "图论",
+          "grade": "A",
+          "state": "L",
+          "title": "埃尔德什–加莱圈分解猜想",
+          "desc": "一个 n 顶点简单图的边可以分成总数至多为常数乘 n 的简单圈和单边。",
+          "links": [
+            "181"
+          ],
+          "page": 10,
+          "block": "a",
+          "alias": ""
+        }
+      ],
+      "n": 10
+    },
+    {
+      "key": "a",
+      "tag": "GPT   /   按领域补充  02",
+      "title": "凸几何、离散几何与群论",
+      "lead": "反例可以一次推翻一条全称断言，但它只说明某个范围内的断言不成立。例如，九维覆盖反例不表示九是最小反例维度；至少用六色也不等于六色一定够用。",
+      "foot": "原图主题的边界以对应形式化为准。马勒猜想在此仅列中心对称情形，不能因为同一论文组还讨论一般凸体，就把一般情形也标成已经机检。",
+      "links": [
+        "87",
+        "156",
+        "158"
+      ],
+      "entries": [
+        {
+          "num": 84,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "凸几何",
+          "grade": "SS",
+          "state": "L",
+          "title": "中心对称情形的马勒猜想",
+          "desc": "确定原点对称凸体与其极体的体积乘积下界，并刻画取等情形。",
+          "links": [
+            "87"
+          ],
+          "page": 11,
+          "block": "a",
+          "alias": ""
+        },
+        {
+          "num": 85,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "凸几何",
+          "grade": "S",
+          "state": "L",
+          "title": "对数布伦–闵可夫斯基猜想",
+          "desc": "在所有维度，对原点对称凸体给出对数加和下的体积不等式。",
+          "links": [
+            "91"
+          ],
+          "page": 11,
+          "block": "a",
+          "alias": ""
+        },
+        {
+          "num": 86,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "离散几何",
+          "grade": "S",
+          "state": "L",
+          "title": "三维周期铺砌猜想的反例",
+          "desc": "构造能够平移铺满三维空间、却不存在全周期平移铺法的形状。",
+          "links": [
+            "155"
+          ],
+          "page": 11,
+          "block": "a",
+          "alias": ""
+        },
+        {
+          "num": 87,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "离散几何",
+          "grade": "S",
+          "state": "L",
+          "title": "平面单位距离图至少需要六色",
+          "desc": "任意五色平面染色都出现一对同色且距离为 1 的点。这给出下界，并不确定精确色数。",
+          "links": [
+            "158"
+          ],
+          "page": 11,
+          "block": "a",
+          "alias": ""
+        },
+        {
+          "num": 88,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "离散几何",
+          "grade": "A",
+          "state": "L",
+          "title": "博尔苏克猜想的九维反例",
+          "desc": "九维空间中存在紧集，不能用十个直径都严格小于原直径的集合覆盖。",
+          "links": [
+            "156"
+          ],
+          "page": 11,
+          "block": "a",
+          "alias": ""
+        },
+        {
+          "num": 89,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "代数与群论",
+          "grade": "SS",
+          "state": "L",
+          "title": "汤普森群 F 无左不变均值",
+          "desc": "构造证明表明，汤普森群 F 不是可和群，无法在它的全部子集上定义左平移不变的有限可加概率。",
+          "links": [
+            "248"
+          ],
+          "page": 11,
+          "block": "a",
+          "alias": ""
+        },
+        {
+          "num": 90,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "代数与群论",
+          "grade": "S",
+          "state": "L",
+          "title": "卡普兰斯基零因子猜想的反例",
+          "desc": "找到无挠群，使其在二元域上的群代数里存在两个非零元素，乘积却为零。",
+          "links": [
+            "196"
+          ],
+          "page": 11,
+          "block": "a",
+          "alias": ""
+        },
+        {
+          "num": 91,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "代数与群论",
+          "grade": "S",
+          "state": "L",
+          "title": "离散群的迪克斯米耶问题",
+          "desc": "离散群的可和性，等价于它的每个一致有界希尔伯特空间表示都可相似变换为酉表示。",
+          "links": [
+            "251"
+          ],
+          "page": 11,
+          "block": "a",
+          "alias": ""
+        },
+        {
+          "num": 92,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "代数与群论",
+          "grade": "S",
+          "state": "L",
+          "title": "奥斯兰德–赖滕猜想的反例",
+          "desc": "在有限维代数中构造反例，表明猜想所设的同调消失条件不能保证模是投射模。",
+          "links": [
+            "199"
+          ],
+          "page": 11,
+          "block": "a",
+          "alias": ""
+        },
+        {
+          "num": 93,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "组合数学",
+          "grade": "A",
+          "state": "L",
+          "title": "循环阿达马矩阵的阶数",
+          "desc": "同时满足循环结构和阿达马正交条件的实符号矩阵，只可能为 1 阶或 4 阶。",
+          "links": [
+            "179"
+          ],
+          "page": 11,
+          "block": "a",
+          "alias": ""
+        }
+      ],
+      "n": 11
+    },
+    {
+      "key": "a",
+      "tag": "GPT   /   按领域补充  03",
+      "title": "分析、数学物理与数学基础",
+      "lead": "这里有两类不同的存在性结果：一类保证满足条件的初值会产生唯一解，另一类通过构造特定的几何对象，说明原先猜测的普遍上界不能成立。",
+      "foot": "原图：用户提供的 2026.12.20《人工智能数学成果 · Lean 首发对照》。本册摘录项目公开陈述与复核日志，不是对所有源码的重新编译或逐篇同行评议。封面插图裁自原图。",
+      "links": [
+        "open",
+        "anth",
+        "clay"
+      ],
+      "entries": [
+        {
+          "num": 94,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "数学物理",
+          "grade": "SS",
+          "state": "L",
+          "title": "相对论弗拉索夫–麦克斯韦方程",
+          "desc": "三维、单一粒子种类，满足相应光滑性、支撑与能量条件的初值有唯一整体经典解。",
+          "links": [
+            "362"
+          ],
+          "page": 12,
+          "block": "a",
+          "alias": ""
+        },
+        {
+          "num": 95,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "复分析",
+          "grade": "S",
+          "state": "L",
+          "title": "布伦南猜想（Brennan）",
+          "desc": "单连通平面区域到圆盘的共形双射，其导数绝对值的 s 次幂在 4/3 < s < 4 时面积可积。",
+          "links": [
+            "72"
+          ],
+          "page": 12,
+          "block": "a",
+          "alias": ""
+        },
+        {
+          "num": 96,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "调和分析",
+          "grade": "S",
+          "state": "L",
+          "title": "L log L 函数的傅里叶级数几乎处处收敛",
+          "desc": "对圆周上满足该可积条件的函数，通常的对称傅里叶部分和沿完整序列几乎处处收敛。",
+          "links": [
+            "75"
+          ],
+          "page": 12,
+          "block": "a",
+          "alias": ""
+        },
+        {
+          "num": 97,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "数学物理",
+          "grade": "A",
+          "state": "L",
+          "title": "球面劳克林态的无扰动谱隙",
+          "desc": "填充因子 1/3 的球面模型，在粒子数充分大时具有统一正谱隙；不把有扰动稳定性一并计入。",
+          "links": [
+            "269"
+          ],
+          "page": 12,
+          "block": "a",
+          "alias": ""
+        },
+        {
+          "num": 98,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "几何与拓扑",
+          "grade": "SS",
+          "state": "L",
+          "title": "丘成桐节点集上界猜想的反例",
+          "desc": "特征函数零集的平方根量级上界在光滑闭曲面上成立；三、四、五维分别有不满足上界的例子。",
+          "links": [
+            "350"
+          ],
+          "page": 12,
+          "block": "a",
+          "alias": ""
+        },
+        {
+          "num": 99,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "几何与拓扑",
+          "grade": "S",
+          "state": "L",
+          "title": "唐纳森的驯服与相容猜想",
+          "desc": "闭四维流形上的几乎复结构若被一个辛形式驯服，就存在与它相容的辛形式。",
+          "links": [
+            "342"
+          ],
+          "page": 12,
+          "block": "a",
+          "alias": ""
+        },
+        {
+          "num": 100,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "数学基础",
+          "grade": "S",
+          "state": "L",
+          "title": "图灵度的刚性",
+          "desc": "保持图灵度偏序的自同构只能是恒等映射，即不能在保留全部可计算性次序的同时重排这些度。",
+          "links": [
+            "241"
+          ],
+          "page": 12,
+          "block": "a",
+          "alias": ""
+        },
+        {
+          "num": 101,
+          "team": "GPT",
+          "date": "未标日",
+          "field": "数学基础",
+          "grade": "A",
+          "state": "L",
+          "title": "单重丢番图表示",
+          "desc": "每个递归可枚举集都有相应的丢番图表示：属于集合的输入恰有一组辅助自然数解，否则无解。",
+          "links": [
+            "242"
+          ],
+          "page": 12,
+          "block": "a",
+          "alias": ""
+        }
+      ],
+      "n": 12
+    }
+  ]
+}
