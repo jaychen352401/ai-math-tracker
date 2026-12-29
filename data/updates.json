@@ -1,7 +1,133 @@
 {
-  "updated_at": "2026-12-28T21:32:46.921Z",
-  "total": 6,
+  "updated_at": "2026-12-29T04:08:59.483Z",
+  "total": 12,
   "items": [
+    {
+      "id": "arxiv-2612.42637",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.26",
+      "published_at": "2026-12-26T08:34:08Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "A linking form obstruction to double slice genus two",
+      "desc": "We prove that twelve prime knots, including 9_48, have double slice genus three in both the smooth and locally flat categories. Their double branched covers have embedding number three. For a separating rational homology 3-sphere, we show that a unique isotro…",
+      "links": [
+        {
+          "label": "arXiv:2612.42637",
+          "url": "https://arxiv.org/abs/2612.42637v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.42577",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.26",
+      "published_at": "2026-12-26T06:51:43Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "Perfect strong Roman $k$-domination",
+      "desc": "In this paper, we investigate the perfect strong Roman $k$-domination number of complete bipartite graphs and trees. To ensure structural consistency with established variants such as perfect double Roman domination, we first formalize this parameter for odd …",
+      "links": [
+        {
+          "label": "arXiv:2612.42577",
+          "url": "https://arxiv.org/abs/2612.42577v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.42474",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.26",
+      "published_at": "2026-12-26T02:05:58Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "Uniqueness of the complex SIC in dimension four",
+      "desc": "We prove that any two sets of sixteen distinct equiangular lines in $\\mathbb{C}^4$ are unitarily equivalent. In particular, every such set is a Weyl--Heisenberg orbit. If four lines admit unit representatives with all six inner products positive, the overlaps…",
+      "links": [
+        {
+          "label": "arXiv:2612.42474",
+          "url": "https://arxiv.org/abs/2612.42474v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.42389",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.25",
+      "published_at": "2026-12-25T21:07:56Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "What Time Reveals. Open Problems in Dynamical Sampling Posed by Akram Aldroubi",
+      "desc": "We consider a collection of open problems posed by Akram Aldroubi in the course of his work on dynamical sampling. Let $A$ be a bounded normal operator and fix a bounded measurable choice of argument. We prove that if the continuous powers of $A$ acting on a …",
+      "links": [
+        {
+          "label": "arXiv:2612.42389",
+          "url": "https://arxiv.org/abs/2612.42389v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.42283",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.25",
+      "published_at": "2026-12-25T16:56:29Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "The mean-field limit for the three-dimensional Coulomb system with independent initial data",
+      "desc": "We prove the mean-field limit for the three-dimensional repulsive Coulomb system without cutoff. The initial phases are independent with common probability density \\(f_0\\in C_c^\\infty(\\R^6)\\). On an explicit interval \\([0,T_0(f_0)]\\) independent of \\(N\\), the…",
+      "links": [
+        {
+          "label": "arXiv:2612.42283",
+          "url": "https://arxiv.org/abs/2612.42283v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.41877",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.25",
+      "published_at": "2026-12-25T07:28:54Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "Ample classes of VC dimension $3$ have unlabeled sample compression schemes of size $3$",
+      "desc": "We prove that every ample (lopsided, shattering-extremal) concept class $C\\subseteq\\{0,1\\}^X$ of VC dimension at most $3$ on a finite ground set $X$ admits a representation map, and hence a proper unlabeled sample compression scheme of size $3$. We grow a sub…",
+      "links": [
+        {
+          "label": "arXiv:2612.41877",
+          "url": "https://arxiv.org/abs/2612.41877v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
     {
       "id": "arxiv-2612.41446",
       "source": "arxiv-ai-math",
