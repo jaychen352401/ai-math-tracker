@@ -1,7 +1,112 @@
 {
-  "updated_at": "2026-12-29T04:08:59.483Z",
-  "total": 12,
+  "updated_at": "2026-12-29T12:57:29.675Z",
+  "total": 17,
   "items": [
+    {
+      "id": "arxiv-2612.45310",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.28",
+      "published_at": "2026-12-28T18:25:25Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "Uniqueness for the $k$-Hessian equation with measure data",
+      "desc": "We prove a comparison principle for the real $k$-Hessian equation and deduce uniqueness for the Dirichlet problem with general nonnegative Radon measure data for all $1\\le k\\le n$. The key step is to establish a maximum inequality for Hessian measures. Our pr…",
+      "links": [
+        {
+          "label": "arXiv:2612.45310",
+          "url": "https://arxiv.org/abs/2612.45310v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.44987",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.28",
+      "published_at": "2026-12-28T15:06:56Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "Finite-Time Breakdown for the Multidimensional Euler-Alignment System with Weakly Singular Kernels",
+      "desc": "We study the Euler--alignment system on $\\mathbb{R}^n$, $n\\ge 2$, with communication kernel $|x|^{-σ}$ throughout the locally integrable range $0<σ<n$. We prove local existence and uniqueness in Sobolev spaces and show that the solution can be continued as lo…",
+      "links": [
+        {
+          "label": "arXiv:2612.44987",
+          "url": "https://arxiv.org/abs/2612.44987v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.44886",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.28",
+      "published_at": "2026-12-28T14:07:56Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "A crossing lemma with constant 2/27",
+      "desc": "We prove that every graph with $n$ vertices and $e\\ge3n$ edges has crossing number at least $e(e-3n)(2e-3n)/(27n^2)$. So the crossing lemma $\\mathrm{cr}(G)\\ge c e^3/n^2$ holds with every constant $c<2/27=1/13.5$ if $e/n$ is sufficiently large, for example wit…",
+      "links": [
+        {
+          "label": "arXiv:2612.44886",
+          "url": "https://arxiv.org/abs/2612.44886v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.44830",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.28",
+      "published_at": "2026-12-28T13:22:17Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "Vertex algebras of Higgsless Lagrangian SCFTs",
+      "desc": "Four-dimensional $\\mathcal N=2$ superconformal Lagrangian theories with a trivial Higgs branch are conjectured to give rise to strongly finite but non-rational vertex operator algebras (VOAs). In this paper, we undertake a systematic study of these algebras f…",
+      "links": [
+        {
+          "label": "arXiv:2612.44830",
+          "url": "https://arxiv.org/abs/2612.44830v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.44687",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.28",
+      "published_at": "2026-12-28T11:34:17Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "Polynomial tractability through nonlinear Monte Carlo: Gradient dependent semilinear heat equations can be solved without the curse of dime…",
+      "desc": "It is challenging to solve high-dimensional partial differential equations (PDEs). Standard deterministic PDE solvers rely on spatial grids and suffer from the curse of dimensionality (COD) in the sense that the number of computational operations grows at lea…",
+      "links": [
+        {
+          "label": "arXiv:2612.44687",
+          "url": "https://arxiv.org/abs/2612.44687v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
     {
       "id": "arxiv-2612.42637",
       "source": "arxiv-ai-math",

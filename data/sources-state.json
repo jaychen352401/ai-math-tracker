@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-29T04:08:59.483Z",
+  "last_run": "2026-12-29T12:57:29.675Z",
   "sources": {
     "mit-drew-index": {
       "name": "Andrew Sutherland 核查索引",
@@ -23,9 +23,9 @@
         "full-bsd"
       ],
       "latest_ref": "13 dirs",
-      "latest_date": "2026-12-29T04:08:59.150Z",
+      "latest_date": "2026-12-29T12:57:29.514Z",
       "added": 0,
-      "checked_at": "2026-12-29T04:08:59.150Z"
+      "checked_at": "2026-12-29T12:57:29.514Z"
     },
     "openai-ten-proofs": {
       "name": "OpenAI ten-proofs",
@@ -34,16 +34,7 @@
       "latest_ref": "94bc0fe",
       "latest_date": "2026-08-02T00:22:31Z",
       "added": 0,
-      "checked_at": "2026-12-29T04:08:59.280Z"
-    },
-    "openai-NavierStokesAndEuler": {
-      "name": "OpenAI NavierStokesAndEuler",
-      "url": "https://github.com/openai/NavierStokesAndEuler",
-      "status": "ok",
-      "latest_ref": "f9e8bc5",
-      "latest_date": "2026-09-10T13:40:53Z",
-      "added": 0,
-      "checked_at": "2026-12-29T04:08:59.280Z"
+      "checked_at": "2026-12-29T12:57:29.645Z"
     },
     "openai-math": {
       "name": "OpenAI math 仓库",
@@ -52,7 +43,25 @@
       "latest_ref": "0364b3e",
       "latest_date": "2026-12-27T07:10:00Z",
       "added": 0,
-      "checked_at": "2026-12-29T04:08:59.292Z"
+      "checked_at": "2026-12-29T12:57:29.655Z"
+    },
+    "arxiv-ai-math": {
+      "name": "arXiv 形式化数学预印本",
+      "url": "https://arxiv.org/list/math/recent",
+      "status": "ok",
+      "latest_ref": "12 scanned",
+      "latest_date": "2026-12-28T18:25:25Z",
+      "added": 5,
+      "checked_at": "2026-12-29T12:57:29.664Z"
+    },
+    "openai-NavierStokesAndEuler": {
+      "name": "OpenAI NavierStokesAndEuler",
+      "url": "https://github.com/openai/NavierStokesAndEuler",
+      "status": "ok",
+      "latest_ref": "f9e8bc5",
+      "latest_date": "2026-09-10T13:40:53Z",
+      "added": 0,
+      "checked_at": "2026-12-29T12:57:29.664Z"
     },
     "anthropics-formal-math": {
       "name": "Anthropic formal-math 仓库",
@@ -61,16 +70,7 @@
       "latest_ref": "6bb031d",
       "latest_date": "2026-12-02T18:16:55Z",
       "added": 0,
-      "checked_at": "2026-12-29T04:08:59.307Z"
-    },
-    "arxiv-ai-math": {
-      "name": "arXiv 形式化数学预印本",
-      "url": "https://arxiv.org/list/math/recent",
-      "status": "ok",
-      "latest_ref": "12 scanned",
-      "latest_date": "2026-12-26T08:34:08Z",
-      "added": 6,
-      "checked_at": "2026-12-29T04:08:59.483Z"
+      "checked_at": "2026-12-29T12:57:29.675Z"
     }
   }
 }
