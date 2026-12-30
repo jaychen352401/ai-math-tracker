@@ -1,7 +1,154 @@
 {
-  "updated_at": "2026-12-30T01:48:02.424Z",
-  "total": 17,
+  "updated_at": "2026-12-30T09:04:54.248Z",
+  "total": 24,
   "items": [
+    {
+      "id": "arxiv-2612.47156",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.29",
+      "published_at": "2026-12-29T18:48:05Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "PhaseRetrieval: a Lean 4 library",
+      "desc": "We introduce a Lean 4 library for the theory of phase retrieval and stable phase retrieval across its various settings and formulations. Its main goal is to support and simplify the formalization of research papers by providing a carefully designed body of sh…",
+      "links": [
+        {
+          "label": "arXiv:2612.47156",
+          "url": "https://arxiv.org/abs/2612.47156v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.47111",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.29",
+      "published_at": "2026-12-29T18:23:06Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "Widening Mathematics: On the Two Foci of Mathematics in the Age of AI",
+      "desc": "It seems that a new pattern has been settling in mathematics: results obtained with AI models are announced together with a formal version for proof assistants, while academics and experts struggle reading the proofs and understanding them. Terence Tao descri…",
+      "links": [
+        {
+          "label": "arXiv:2612.47111",
+          "url": "https://arxiv.org/abs/2612.47111v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.47009",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.29",
+      "published_at": "2026-12-29T17:37:50Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "Russian and Brazilian draughts are solved",
+      "desc": "We prove that both Russian and Brazilian draughts, two relatives of checkers, are draws: From the starting position, neither player can force a win. For each game, a computer search linked the starting position to tables of solved endgames with more than 600 …",
+      "links": [
+        {
+          "label": "arXiv:2612.47009",
+          "url": "https://arxiv.org/abs/2612.47009v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.46897",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.29",
+      "published_at": "2026-12-29T16:29:22Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "Four colours suffice for strong majority edge colouring",
+      "desc": "In a strong majority edge colouring, no colour occurs on more than half of the edges adjacent to any given edge. We prove that four colours suffice for every finite simple graph in which no leaf has a neighbour of degree two. This proves Conjecture 14 of Kali…",
+      "links": [
+        {
+          "label": "arXiv:2612.46897",
+          "url": "https://arxiv.org/abs/2612.46897v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.46885",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.29",
+      "published_at": "2026-12-29T16:20:32Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "The Ramsey number $R(C_4,C_4,K_4)$ is 20",
+      "desc": "We show that every colouring of the edges of $K_{20}$ in red, blue and green contains a red $C_4$, a blue $C_4$ or a green $K_4$. Together with the known colouring of $K_{19}$ this gives $R(C_4,C_4,K_4)=20$, where previously only $20\\le R(C_4,C_4,K_4)\\le 21$ …",
+      "links": [
+        {
+          "label": "arXiv:2612.46885",
+          "url": "https://arxiv.org/abs/2612.46885v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.46879",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.29",
+      "published_at": "2026-12-29T16:17:49Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "Balancing a decreasing sequence under a round-robin constraint",
+      "desc": "Items of non-increasing value are handed out one at a time to $n$ players. Graham's LPT rule gives each item to the player whose total is smallest. Under a round-robin constraint --- the items are cut into consecutive blocks of $n$ and each player takes exact…",
+      "links": [
+        {
+          "label": "arXiv:2612.46879",
+          "url": "https://arxiv.org/abs/2612.46879v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.46520",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.29",
+      "published_at": "2026-12-29T12:47:51Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "Who wins the generalized Alice/Bob HH vs HT game?",
+      "desc": "A fair coin is tossed $n$ times. Alice scores a point whenever the word $w_A$ appears, and Bob scores a point whenever the word $w_B$ appears, where $w_A$ and $w_B$ are distinct words of the same length $k\\ge2$ in the alphabet \\{H,T\\}. The winner is the playe…",
+      "links": [
+        {
+          "label": "arXiv:2612.46520",
+          "url": "https://arxiv.org/abs/2612.46520v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
     {
       "id": "arxiv-2612.45310",
       "source": "arxiv-ai-math",
