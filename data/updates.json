@@ -1,7 +1,49 @@
 {
-  "updated_at": "2026-12-31T03:29:45.294Z",
-  "total": 29,
+  "updated_at": "2026-12-31T11:29:55.361Z",
+  "total": 31,
   "items": [
+    {
+      "id": "arxiv-2612.48612",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.30",
+      "published_at": "2026-12-30T15:10:56Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "Exact book Ramsey numbers from two-block constructions and the consecutive cases through $n=75$",
+      "desc": "Let $B_k$ be the graph formed by $k$ triangles sharing an edge. We give explicit two-block colorings that establish $R(B_{n-1},B_n)=4n-1$ for $n=64,65,68,73,78,81,109$. Together with earlier results, the first four cases establish the equality for every $2\\le…",
+      "links": [
+        {
+          "label": "arXiv:2612.48612",
+          "url": "https://arxiv.org/abs/2612.48612v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.48490",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.30",
+      "published_at": "2026-12-30T14:03:33Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "Formalization of the real interpolation theorem for the Carleson project",
+      "desc": "The Marcinkiewicz real interpolation theorem is a cornerstone result in harmonic analysis. We formalize a generalized version in the Lean theorem prover, which enables proving weak type estimates for the Hardy--Littlewood maximal function. To our knowledge, t…",
+      "links": [
+        {
+          "label": "arXiv:2612.48490",
+          "url": "https://arxiv.org/abs/2612.48490v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
     {
       "id": "arxiv-2612.47905",
       "source": "arxiv-ai-math",
