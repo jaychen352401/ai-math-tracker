@@ -1,7 +1,112 @@
 {
-  "updated_at": "2026-12-30T22:53:04.187Z",
-  "total": 24,
+  "updated_at": "2026-12-31T03:29:45.294Z",
+  "total": 29,
   "items": [
+    {
+      "id": "arxiv-2612.47905",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.30",
+      "published_at": "2026-12-30T07:19:54Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "Fox's trapezoidal conjecture for alternating closed 3-braids",
+      "desc": "Fox conjectured that the absolute values of the coefficients of the Alexander polynomial of an alternating link form a trapezoidal sequence. We prove this for the closure of every 3-braid $σ_1^{a_1}σ_2^{-b_1}\\cdotsσ_1^{a_m}σ_2^{-b_m}$ with $m\\ge1$ and all $a_…",
+      "links": [
+        {
+          "label": "arXiv:2612.47905",
+          "url": "https://arxiv.org/abs/2612.47905v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.47844",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.30",
+      "published_at": "2026-12-30T06:21:13Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "Sharper Block-Preserving Permutation Codes: A Lean-Checked Strengthening of the GLN Separation Lemma",
+      "desc": "Let $N=rm$, where $r$ blocks each have $m=2^{4n}$ positions. A lemma of the GLN Lean project gives $2^{nN}$ block-preserving permutations with pairwise Hamming distance greater than $N/2$ for $n\\ge3$. We count fixed subsets of independent relative permutation…",
+      "links": [
+        {
+          "label": "arXiv:2612.47844",
+          "url": "https://arxiv.org/abs/2612.47844v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.47507",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.30",
+      "published_at": "2026-12-30T00:20:23Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "Collatz survivor histories as a random walk with a wall",
+      "desc": "The multiplicative-survivor ensemble of the Collatz map is, exactly, the law of a random walk with geometric steps killed at the origin. This identification yields a closed theory of the ensemble. Its survival function obeys an exact one-step flow, which in H…",
+      "links": [
+        {
+          "label": "arXiv:2612.47507",
+          "url": "https://arxiv.org/abs/2612.47507v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.47276",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.29",
+      "published_at": "2026-12-29T19:30:24Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "Lollipop Graphs Maximize Cover Time",
+      "desc": "Which connected simple graph on $n$ vertices takes the longest to cover by simple random walk? Feige proved that the maximum expected cover time is asymptotic to $4n^3/27$. A lollipop, which is a clique with a path attached at one vertex, achieves this bound.…",
+      "links": [
+        {
+          "label": "arXiv:2612.47276",
+          "url": "https://arxiv.org/abs/2612.47276v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.47272",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.29",
+      "published_at": "2026-12-29T19:28:06Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "Lost in Discretization: Which Conservation Laws Survive Gradient Steps?",
+      "desc": "Gradient flow on a deep linear network preserves the Gram differences between adjacent layers, called balances. We prove that the balances determine every continuous local conservation law common to all smooth losses on the product wherever the balance map ha…",
+      "links": [
+        {
+          "label": "arXiv:2612.47272",
+          "url": "https://arxiv.org/abs/2612.47272v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
     {
       "id": "arxiv-2612.47156",
       "source": "arxiv-ai-math",
