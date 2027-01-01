@@ -1,7 +1,71 @@
 {
-  "updated_at": "2026-12-31T18:58:18.033Z",
-  "total": 31,
+  "updated_at": "2027-01-01T00:15:41.605Z",
+  "total": 34,
   "items": [
+    {
+      "id": "openai-math-commit-a2bbc6fd79",
+      "source": "openai-math",
+      "source_label": "OpenAI 数学库",
+      "team": "GPT",
+      "date": "12.31",
+      "published_at": "2026-12-31T22:34:17Z",
+      "field": "仓库新提交",
+      "grade": "—",
+      "state": "L",
+      "title": "openai/math 新提交：Merge pull request #12 from openai/codex/update-12-31",
+      "desc": "Merge pull request #12 from openai/codex/update-12-31 Add December 31 mathematics manuscripts and Lean formalizations",
+      "links": [
+        {
+          "label": "提交 a2bbc6f",
+          "url": "https://github.com/openai/math/commit/a2bbc6fd79ca59f967fa6599169d1e688ca75185"
+        }
+      ],
+      "auto_fetched": true
+    },
+    {
+      "id": "openai-math-commit-c2ab1aacf3",
+      "source": "openai-math",
+      "source_label": "OpenAI 数学库",
+      "team": "GPT",
+      "date": "12.31",
+      "published_at": "2026-12-31T22:12:31Z",
+      "field": "仓库新提交",
+      "grade": "—",
+      "state": "L",
+      "title": "openai/math 新提交：Add December 31 mathematics manuscripts and Lean formalizations",
+      "desc": "Add December 31 mathematics manuscripts and Lean formalizations",
+      "links": [
+        {
+          "label": "提交 c2ab1aa",
+          "url": "https://github.com/openai/math/commit/c2ab1aacf3956511db957253dc2a81f987ce529a"
+        }
+      ],
+      "auto_fetched": true
+    },
+    {
+      "id": "openai-math-history-2026-12-31",
+      "source": "openai-math",
+      "source_label": "OpenAI 数学库",
+      "team": "GPT",
+      "date": "12.31",
+      "published_at": "2026-12-31T00:00:00.000Z",
+      "field": "自动检索更新",
+      "grade": "—",
+      "state": "L",
+      "title": "OpenAI math 更新：December 31, 2026",
+      "desc": "New Results Added *Robust blowup in unforced 3D Navier–Stokes* (family 388). Paper IV gives a construction of stable finite-time blowup on ℝ³ at every positive viscosity. It uses the results of Papers I–III on vorticity preparation and pressure feedback to sustain a cascade toward a single singular…",
+      "links": [
+        {
+          "label": "项目 388",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/388.md"
+        },
+        {
+          "label": "history.md",
+          "url": "https://github.com/openai/math/blob/main/history.md"
+        }
+      ],
+      "auto_fetched": true
+    },
     {
       "id": "arxiv-2612.48612",
       "source": "arxiv-ai-math",
