@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T00:15:41.605Z",
-  "total": 34,
+  "updated_at": "2027-01-01T07:29:16.248Z",
+  "total": 42,
   "items": [
     {
       "id": "openai-math-commit-a2bbc6fd79",
@@ -41,6 +41,174 @@
         }
       ],
       "auto_fetched": true
+    },
+    {
+      "id": "arxiv-2612.51110",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.31",
+      "published_at": "2026-12-31T18:38:42Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "Post-linearization physical-state realization for constrained rigid-flexible multibody systems at moving operating points",
+      "desc": "Multibody solvers linearize constrained rigid-flexible systems in independent states selected by numerical pivoting or tangent-space orthogonalization. At moving operating points of rolling vehicles or spinning rotorcraft, state transformations vary along the…",
+      "links": [
+        {
+          "label": "arXiv:2612.51110",
+          "url": "https://arxiv.org/abs/2612.51110v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.51064",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.31",
+      "published_at": "2026-12-31T18:18:35Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "Hamilton paths with prescribed ends and Hamilton cycles in bounded-composition graphs",
+      "desc": "A bounded-composition graph has as vertices the placements of a fixed number of indistinguishable balls in labeled bins of prescribed positive capacities, equivalently the combinations of a given size of a multiset. An edge moves one ball between bins. We pro…",
+      "links": [
+        {
+          "label": "arXiv:2612.51064",
+          "url": "https://arxiv.org/abs/2612.51064v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.51055",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.31",
+      "published_at": "2026-12-31T18:15:46Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "A proof of the Gaitsgory--Raskin characteristic cycle identity in geometric Langlands for central quotients of $\\mathrm{SL}_n$",
+      "desc": "For a smooth complex projective curve of genus at least two we prove the Gaitsgory--Raskin characteristic cycle identity in geometric Langlands for every central quotient of $\\mathrm{SL}_n$. For each irreducible parameter the cycle of the canonical Hecke eige…",
+      "links": [
+        {
+          "label": "arXiv:2612.51055",
+          "url": "https://arxiv.org/abs/2612.51055v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.50866",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.31",
+      "published_at": "2026-12-31T16:47:46Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "A minimum degree theorem for nontrivial $d$-wise $t$-intersecting families",
+      "desc": "Let $\\mathcal{F} \\subset \\binom{[n]}{k}$ be a nontrivial $t$-intersecting family and let $δ(\\mathcal{F})$ denote the minimum degree of $\\mathcal{F}$. We prove a minimum degree version of the $t$-intersecting Hilton-Milner theorem proved by Frankl and Ahlswede…",
+      "links": [
+        {
+          "label": "arXiv:2612.50866",
+          "url": "https://arxiv.org/abs/2612.50866v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.50851",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.31",
+      "published_at": "2026-12-31T16:40:27Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "Optimal Oracle Complexity of Saddle-Point Problems with Nonlinear Coupling",
+      "desc": "We study $\\min_x\\max_y\\{f(x)+G(x,y)-g(y)\\}$ with separate gradient oracles for the smooth strongly convex functions $f,g$ and the smooth convex-concave coupling $G$. We extend the complexity separation of Borodich, Gasnikov and Kovalev (ICML 2025) from biline…",
+      "links": [
+        {
+          "label": "arXiv:2612.50851",
+          "url": "https://arxiv.org/abs/2612.50851v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.50600",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.31",
+      "published_at": "2026-12-31T14:37:07Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "Beyond Homogeneity: A Classification of Conservation Laws in Neural Networks",
+      "desc": "A conservation law is a function of the parameters that remains constant along gradient flow, irrespective of the training data and the loss function. For homogeneous activations, one such law is known for each hidden neuron. We determine when nonconstant con…",
+      "links": [
+        {
+          "label": "arXiv:2612.50600",
+          "url": "https://arxiv.org/abs/2612.50600v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.50591",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.31",
+      "published_at": "2026-12-31T14:32:54Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "Global Connectivity in Implicit Graphs via Independent Local Computations: The Gaussian Moat Problem at Trillion-Prime Scale",
+      "desc": "In 2004 Tsuchimura used 38 CPUs at 1.4 GHz for about 80 hours to determine how far one could travel from zero among the Gaussian primes in steps of at most $\\sqrt{32}$. On one RTX 4090 and its host CPU we recovered his farthest prime and his count of 103,711,…",
+      "links": [
+        {
+          "label": "arXiv:2612.50591",
+          "url": "https://arxiv.org/abs/2612.50591v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
+    },
+    {
+      "id": "arxiv-2612.50586",
+      "source": "arxiv-ai-math",
+      "source_label": "arXiv 预印本",
+      "team": "arXiv",
+      "date": "12.31",
+      "published_at": "2026-12-31T14:30:11Z",
+      "field": "形式化 / 预印本",
+      "grade": "—",
+      "state": "P",
+      "title": "A sharp regularity threshold for the skew mean curvature flow of surfaces near a plane",
+      "desc": "We study the skew mean curvature flow of surfaces in $\\mathbb{R}^4$ for small perturbations of a plane, in the modified heat gauge of Zhang and Zhou. Let $\\varrho$ be the Sobolev regularity of the second fundamental form; the scaling-critical value is $\\varrh…",
+      "links": [
+        {
+          "label": "arXiv:2612.50586",
+          "url": "https://arxiv.org/abs/2612.50586v1"
+        }
+      ],
+      "auto_fetched": true,
+      "supplementary": true
     },
     {
       "id": "openai-math-history-2026-12-31",
